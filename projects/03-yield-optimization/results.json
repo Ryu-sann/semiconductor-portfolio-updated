@@ -1,0 +1,298 @@
+{
+  "setup": {
+    "units": 1567,
+    "sensors_after_cleaning": 442,
+    "fail_rate_pct": 6.64,
+    "fails": 104
+  },
+  "forest_test_roc_auc": 0.7736,
+  "rank_agreement": {
+    "spearman_full_442_sensors": {
+      "correlation__ttest": 0.881,
+      "correlation__rf_impurity": 0.313,
+      "correlation__permutation": -0.002,
+      "ttest__rf_impurity": 0.348,
+      "ttest__permutation": 0.05,
+      "rf_impurity__permutation": 0.078
+    },
+    "top15_overlap_counts": {
+      "correlation__ttest": 5,
+      "correlation__rf_impurity": 5,
+      "correlation__permutation": 2,
+      "ttest__rf_impurity": 6,
+      "ttest__permutation": 3,
+      "rf_impurity__permutation": 4
+    }
+  },
+  "consensus": {
+    "sensors_in_any_top15": 43,
+    "max_possible_if_perfect_agreement": 15,
+    "in_all_4_methods": [
+      "sensor_59",
+      "sensor_103"
+    ],
+    "in_3_or_more": [
+      "sensor_59",
+      "sensor_103",
+      "sensor_510",
+      "sensor_129"
+    ],
+    "table": {
+      "sensor_59": {
+        "methods_agreeing": 4,
+        "rank_correlation": 1,
+        "rank_ttest": 2,
+        "rank_rf_impurity": 1,
+        "rank_permutation": 1
+      },
+      "sensor_103": {
+        "methods_agreeing": 4,
+        "rank_correlation": 2,
+        "rank_ttest": 3,
+        "rank_rf_impurity": 2,
+        "rank_permutation": 2
+      },
+      "sensor_510": {
+        "methods_agreeing": 3,
+        "rank_correlation": 3,
+        "rank_ttest": 15,
+        "rank_rf_impurity": 9,
+        "rank_permutation": 314
+      },
+      "sensor_129": {
+        "methods_agreeing": 3,
+        "rank_correlation": 13,
+        "rank_ttest": 1,
+        "rank_rf_impurity": 4,
+        "rank_permutation": 85
+      },
+      "sensor_28": {
+        "methods_agreeing": 2,
+        "rank_correlation": 10,
+        "rank_ttest": 4,
+        "rank_rf_impurity": 102,
+        "rank_permutation": 28
+      },
+      "sensor_33": {
+        "methods_agreeing": 2,
+        "rank_correlation": 27,
+        "rank_ttest": 90,
+        "rank_rf_impurity": 6,
+        "rank_permutation": 10
+      },
+      "sensor_21": {
+        "methods_agreeing": 2,
+        "rank_correlation": 8,
+        "rank_ttest": 27,
+        "rank_rf_impurity": 13,
+        "rank_permutation": 330
+      },
+      "sensor_180": {
+        "methods_agreeing": 2,
+        "rank_correlation": 29,
+        "rank_ttest": 12,
+        "rank_rf_impurity": 31,
+        "rank_permutation": 13
+      },
+      "sensor_130": {
+        "methods_agreeing": 2,
+        "rank_correlation": 35,
+        "rank_ttest": 7,
+        "rank_rf_impurity": 10,
+        "rank_permutation": 158
+      },
+      "sensor_125": {
+        "methods_agreeing": 2,
+        "rank_correlation": 24,
+        "rank_ttest": 6,
+        "rank_rf_impurity": 14,
+        "rank_permutation": 356
+      },
+      "sensor_205": {
+        "methods_agreeing": 2,
+        "rank_correlation": 66,
+        "rank_ttest": 103,
+        "rank_rf_impurity": 8,
+        "rank_permutation": 3
+      },
+      "sensor_436": {
+        "methods_agreeing": 1,
+        "rank_correlation": 11,
+        "rank_ttest": 76,
+        "rank_rf_impurity": 200,
+        "rank_permutation": 242
+      },
+      "sensor_435": {
+        "methods_agreeing": 1,
+        "rank_correlation": 9,
+        "rank_ttest": 68,
+        "rank_rf_impurity": 235,
+        "rank_permutation": 235
+      },
+      "sensor_434": {
+        "methods_agreeing": 1,
+        "rank_correlation": 6,
+        "rank_ttest": 62,
+        "rank_rf_impurity": 138,
+        "rank_permutation": 335
+      },
+      "sensor_430": {
+        "methods_agreeing": 1,
+        "rank_correlation": 7,
+        "rank_ttest": 58,
+        "rank_rf_impurity": 107,
+        "rank_permutation": 20
+      },
+      "sensor_431": {
+        "methods_agreeing": 1,
+        "rank_correlation": 5,
+        "rank_ttest": 44,
+        "rank_rf_impurity": 40,
+        "rank_permutation": 263
+      },
+      "sensor_348": {
+        "methods_agreeing": 1,
+        "rank_correlation": 4,
+        "rank_ttest": 34,
+        "rank_rf_impurity": 112,
+        "rank_permutation": 175
+      },
+      "sensor_163": {
+        "methods_agreeing": 1,
+        "rank_correlation": 15,
+        "rank_ttest": 40,
+        "rank_rf_impurity": 79,
+        "rank_permutation": 156
+      },
+      "sensor_298": {
+        "methods_agreeing": 1,
+        "rank_correlation": 14,
+        "rank_ttest": 39,
+        "rank_rf_impurity": 94,
+        "rank_permutation": 282
+      },
+      "sensor_122": {
+        "methods_agreeing": 1,
+        "rank_correlation": 30,
+        "rank_ttest": 8,
+        "rank_rf_impurity": 100,
+        "rank_permutation": 192
+      }
+    }
+  },
+  "forest_rank_stability": {
+    "seeds": 5,
+    "mean_top15_overlap_between_seed_pairs": 7.3,
+    "min_overlap": 5,
+    "max_overlap": 9,
+    "sensors_in_all_5_seed_top15": [
+      "sensor_103",
+      "sensor_130",
+      "sensor_205",
+      "sensor_59"
+    ]
+  },
+  "decile_sensors": [
+    "sensor_59",
+    "sensor_103",
+    "sensor_510"
+  ],
+  "decile_analysis": {
+    "sensor_59": {
+      "n_bins": 10,
+      "failure_rate_by_decile_pct": [
+        5.1,
+        3.18,
+        1.92,
+        1.91,
+        3.12,
+        7.19,
+        4.46,
+        6.41,
+        16.56,
+        16.56
+      ],
+      "units_per_decile": [
+        157,
+        157,
+        156,
+        157,
+        160,
+        153,
+        157,
+        156,
+        157,
+        157
+      ],
+      "min_decile_rate_pct": 1.91,
+      "max_decile_rate_pct": 16.56,
+      "spread_ratio_max_over_min": 8.67,
+      "monotonicity_spearman_rho": 0.681,
+      "monotonicity_p": 0.0302
+    },
+    "sensor_103": {
+      "n_bins": 10,
+      "failure_rate_by_decile_pct": [
+        5.06,
+        1.92,
+        1.92,
+        6.43,
+        3.8,
+        3.27,
+        4.83,
+        12.35,
+        12.18,
+        14.47
+      ],
+      "units_per_decile": [
+        158,
+        156,
+        156,
+        171,
+        158,
+        153,
+        145,
+        162,
+        156,
+        152
+      ],
+      "min_decile_rate_pct": 1.92,
+      "max_decile_rate_pct": 14.47,
+      "spread_ratio_max_over_min": 7.53,
+      "monotonicity_spearman_rho": 0.681,
+      "monotonicity_p": 0.0302
+    },
+    "sensor_510": {
+      "n_bins": 10,
+      "failure_rate_by_decile_pct": [
+        1.91,
+        5.1,
+        5.77,
+        4.46,
+        4.43,
+        7.74,
+        3.82,
+        7.64,
+        10.26,
+        15.29
+      ],
+      "units_per_decile": [
+        157,
+        157,
+        156,
+        157,
+        158,
+        155,
+        157,
+        157,
+        156,
+        157
+      ],
+      "min_decile_rate_pct": 1.91,
+      "max_decile_rate_pct": 15.29,
+      "spread_ratio_max_over_min": 8.0,
+      "monotonicity_spearman_rho": 0.685,
+      "monotonicity_p": 0.0289
+    }
+  }
+}

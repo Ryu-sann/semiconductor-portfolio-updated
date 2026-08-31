@@ -1,0 +1,233 @@
+{
+  "dataset": {
+    "units": 1567,
+    "sensors_raw": 590,
+    "fails": 104,
+    "passes": 1463,
+    "fail_rate": 0.0664,
+    "date_min": "2008-07-19 11:55:00",
+    "date_max": "2008-10-17 06:07:00",
+    "overall_missing_pct": 4.54,
+    "sensors_all_missing_or_constant": 116
+  },
+  "cleaning": {
+    "max_missing_threshold": 0.4,
+    "sensors_kept": 442,
+    "sensors_dropped": 148,
+    "train_units": 1096,
+    "test_units": 471,
+    "train_fails": 73,
+    "test_fails": 31
+  },
+  "screening": {
+    "top_n_used": 40,
+    "n_p_below_005": 56,
+    "n_expected_by_chance": 22.1,
+    "n_q_below_010": 17,
+    "top_sensors": [
+      {
+        "sensor": "sensor_129",
+        "abs_t": 5.1357,
+        "p_value": 0.0,
+        "cohens_d": 0.4293,
+        "mean_fail": -0.0618,
+        "mean_pass": -0.5805,
+        "q_value": 0.0006
+      },
+      {
+        "sensor": "sensor_103",
+        "abs_t": 4.7635,
+        "p_value": 0.0,
+        "cohens_d": 0.6495,
+        "mean_fail": -0.008,
+        "mean_pass": -0.0099,
+        "q_value": 0.0008
+      },
+      {
+        "sensor": "sensor_577",
+        "abs_t": 4.6771,
+        "p_value": 0.0,
+        "cohens_d": -0.2454,
+        "mean_fail": 13.7802,
+        "mean_pass": 16.7669,
+        "q_value": 0.0008
+      },
+      {
+        "sensor": "sensor_135",
+        "abs_t": 4.4332,
+        "p_value": 0.0,
+        "cohens_d": -0.2488,
+        "mean_fail": 104.6027,
+        "mean_pass": 119.132,
+        "q_value": 0.0019
+      },
+      {
+        "sensor": "sensor_408",
+        "abs_t": 4.3603,
+        "p_value": 0.0,
+        "cohens_d": -0.246,
+        "mean_fail": 4.7487,
+        "mean_pass": 5.392,
+        "q_value": 0.0021
+      },
+      {
+        "sensor": "sensor_270",
+        "abs_t": 3.9016,
+        "p_value": 0.0002,
+        "cohens_d": -0.2806,
+        "mean_fail": 27.1366,
+        "mean_pass": 29.51,
+        "q_value": 0.0098
+      },
+      {
+        "sensor": "sensor_573",
+        "abs_t": 3.8969,
+        "p_value": 0.0002,
+        "cohens_d": -0.2467,
+        "mean_fail": 0.2888,
+        "mean_pass": 0.3495,
+        "q_value": 0.0098
+      },
+      {
+        "sensor": "sensor_59",
+        "abs_t": 3.8128,
+        "p_value": 0.0003,
+        "cohens_d": 0.5859,
+        "mean_fail": 7.8195,
+        "mean_pass": 2.7291,
+        "q_value": 0.0151
+      },
+      {
+        "sensor": "sensor_575",
+        "abs_t": 3.2549,
+        "p_value": 0.0015,
+        "cohens_d": -0.2231,
+        "mean_fail": 0.0907,
+        "mean_pass": 0.1058,
+        "q_value": 0.0577
+      },
+      {
+        "sensor": "sensor_428",
+        "abs_t": 3.1795,
+        "p_value": 0.0015,
+        "cohens_d": -0.1107,
+        "mean_fail": 3.1177,
+        "mean_pass": 4.3573,
+        "q_value": 0.0577
+      },
+      {
+        "sensor": "sensor_125",
+        "abs_t": 3.1765,
+        "p_value": 0.0021,
+        "cohens_d": -0.3271,
+        "mean_fail": 1.0994,
+        "mean_pass": 1.1906,
+        "q_value": 0.0577
+      },
+      {
+        "sensor": "sensor_122",
+        "abs_t": 3.158,
+        "p_value": 0.0022,
+        "cohens_d": -0.3143,
+        "mean_fail": 3.6545,
+        "mean_pass": 3.935,
+        "q_value": 0.0577
+      },
+      {
+        "sensor": "sensor_510",
+        "abs_t": 3.1561,
+        "p_value": 0.0023,
+        "cohens_d": 0.5826,
+        "mean_fail": 78.5928,
+        "mean_pass": 55.3872,
+        "q_value": 0.0577
+      },
+      {
+        "sensor": "sensor_316",
+        "abs_t": 3.1507,
+        "p_value": 0.0022,
+        "cohens_d": -0.3376,
+        "mean_fail": 5.6457,
+        "mean_pass": 5.9888,
+        "q_value": 0.0577
+      },
+      {
+        "sensor": "sensor_127",
+        "abs_t": 3.1003,
+        "p_value": 0.0026,
+        "cohens_d": -0.3034,
+        "mean_fail": 0.6128,
+        "mean_pass": 0.6535,
+        "q_value": 0.0577
+      }
+    ]
+  },
+  "baseline_always_pass": {
+    "accuracy": 0.9342,
+    "recall": 0.0,
+    "precision": 0.0
+  },
+  "models": {
+    "logistic_regression": {
+      "roc_auc": 0.7523,
+      "average_precision": 0.1723,
+      "at_threshold_0.5": {
+        "threshold": 0.5,
+        "tn": 340,
+        "fp": 100,
+        "fn": 10,
+        "tp": 21,
+        "accuracy": 0.7665,
+        "recall": 0.6774,
+        "precision": 0.1736,
+        "f1": 0.2763,
+        "false_alarm_rate": 0.2273
+      },
+      "at_recall_60pct": {
+        "threshold": 0.5141,
+        "tn": 345,
+        "fp": 95,
+        "fn": 12,
+        "tp": 19,
+        "accuracy": 0.7728,
+        "recall": 0.6129,
+        "precision": 0.1667,
+        "f1": 0.2621,
+        "false_alarm_rate": 0.2159
+      }
+    },
+    "random_forest": {
+      "roc_auc": 0.7711,
+      "average_precision": 0.1864,
+      "at_threshold_0.5": {
+        "threshold": 0.5,
+        "tn": 440,
+        "fp": 0,
+        "fn": 31,
+        "tp": 0,
+        "accuracy": 0.9342,
+        "recall": 0.0,
+        "precision": 0.0,
+        "f1": 0.0,
+        "false_alarm_rate": 0.0
+      },
+      "at_recall_60pct": {
+        "threshold": 0.095,
+        "tn": 338,
+        "fp": 102,
+        "fn": 12,
+        "tp": 19,
+        "accuracy": 0.758,
+        "recall": 0.6129,
+        "precision": 0.157,
+        "f1": 0.25,
+        "false_alarm_rate": 0.2318
+      }
+    }
+  },
+  "cv_check_all_sensors_logit": {
+    "roc_auc_5fold": 0.6567,
+    "average_precision_5fold": 0.13,
+    "note": "all 442 sensors, no screening; sanity check that the signal is weak overall"
+  }
+}

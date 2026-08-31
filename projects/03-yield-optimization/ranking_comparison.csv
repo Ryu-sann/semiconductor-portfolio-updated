@@ -1,0 +1,16 @@
+,correlation_top15,ttest_top15,rf_impurity_top15,permutation_top15
+1,sensor_59,sensor_129,sensor_59,sensor_59
+2,sensor_103,sensor_59,sensor_103,sensor_103
+3,sensor_510,sensor_103,sensor_64,sensor_205
+4,sensor_348,sensor_28,sensor_129,sensor_390
+5,sensor_431,sensor_316,sensor_477,sensor_152
+6,sensor_434,sensor_125,sensor_33,sensor_416
+7,sensor_430,sensor_130,sensor_65,sensor_287
+8,sensor_21,sensor_122,sensor_205,sensor_153
+9,sensor_435,sensor_127,sensor_510,sensor_489
+10,sensor_28,sensor_573,sensor_130,sensor_33
+11,sensor_436,sensor_124,sensor_341,sensor_104
+12,sensor_210,sensor_180,sensor_351,sensor_182
+13,sensor_129,sensor_428,sensor_21,sensor_180
+14,sensor_298,sensor_575,sensor_125,sensor_310
+15,sensor_163,sensor_510,sensor_213,sensor_254
